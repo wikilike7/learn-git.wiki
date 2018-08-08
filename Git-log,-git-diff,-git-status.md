@@ -1,5 +1,3 @@
-# Git log, git diff, git status
-
 ## git log
 
 `git log` 用于查看我们往仓库里提交的日志，查看是谁提交，什么时间提交，提交了什么
